@@ -1,6 +1,7 @@
 # Topología familia Smith y red SOHO
 
-# Introducción: Para empezar a diseñar una topología red tenemos que estar bien informados que tipo de red vamos a realizar (SOHO, red de negocio o red mundial). En este caso especifico vamos realizar un red Small office ó Home office. Esta se refiere a una red de área local diseñada para pequeñas empresas. Como bien sabemos la familia Smith busca tener conexión tanto por cable como inalámbrica para poder acceder desde cualquier dispositivo que se encuentre en su casa, encajando perfectamente en el modelo que ofrece este tipo de red.
+# Introducción: 
+Para empezar a diseñar una topología red tenemos que estar bien informados que tipo de red vamos a realizar (SOHO, red de negocio o red mundial). En este caso especifico vamos realizar un red Small office ó Home office. Esta se refiere a una red de área local diseñada para pequeñas empresas. Como bien sabemos la familia Smith busca tener conexión tanto por cable como inalámbrica para poder acceder desde cualquier dispositivo que se encuentre en su casa, encajando perfectamente en el modelo que ofrece este tipo de red.
 
 # Parte 1:
 
@@ -21,6 +22,7 @@ Teniendo en cuenta los componentes necesarios nos dispusimos a identificarlos en
 
 **Uso de Claude** (Sonnet 5 - medio): 
 > _Mensaje propio:_ "mira acá escogí los elementos que considero pertinentes para esta entrega."
+
 > _Respuesta de la IA:_ ¡Buena selección! Se nota que entendiste bien la lógica de los 3 entornos. Vamos a revisar lo que tienes y afinar un par de detalles antes de que empieces a conectar cables.
 
 Lo que veo bien
@@ -38,6 +40,7 @@ Noto que en el lado de los Smith pusiste dos routers: el Router1 (PT8200) y el H
 ***
 
 > _Mensaje propio:_ "claro imagino que el otro router debería de estar en el lado de los servidores a lo mejor un servidor por router pero no te podría sustentar la razón, siento que con un router funciona como representación, ahora obviamente creo que en la vida real no funciona tan simple y a lo mejor se usen como hasta 3, uno por cada servidor y otro que conecte los dos servidores"
+
 > _Respuesta de la IA:_ Vas por buen camino en la intuición, pero aquí sí hay una idea que vale la pena corregir antes de que la lleves al simulador, porque te va a ahorrar trabajo innecesario.
 
 Sobre "un router por servidor"

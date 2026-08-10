@@ -1,6 +1,6 @@
 # Topología familia Smith y red SOHO
 
-# Parte 2: 
+# Parte 2: Conexión entre dispositivos
 
 Para esta segunda parte implementamos el enlace de cada dispositivo para ir creando una topología más real con componentes de capa física (cables), para este caso utilizamos el Cooper Straight Throught que sirve para conectar dispositivos diferentes de manera directa. 
 

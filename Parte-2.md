@@ -60,5 +60,9 @@ Adicionalmente también se valido de que cada dispositivo dentro de la casa estu
 
 Para todos estos tres dispositivos se empleo el concepto DHCP (protocolo de dirección dinámica de host) esto para que cada dispositivo este conectado a una red y se pueda "comunicar" con diferentes dispositivos en la misma red
 
+**Uso de Claude** (Sonnet 5 - medio): 
+
+
+
 
 

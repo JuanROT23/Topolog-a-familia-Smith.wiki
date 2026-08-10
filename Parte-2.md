@@ -23,10 +23,13 @@ Por otro lado se realizó la configuración ip de cada dispositivo por la parte 
 > Subnet mask: 250.250.250.0
 
 * Conexión Switch con servidores
+
 Servidor 1
 > Ipv4: 192.168.25.60            
 > Subnet mask: 250.250.250.0
+
 Servidor 2
+
 > Ipv4: 192.168.25.61            
 > Subnet mask: 250.250.250.0
 

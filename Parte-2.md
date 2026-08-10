@@ -25,11 +25,40 @@ Por otro lado se realizó la configuración ip de cada dispositivo por la parte 
 * Conexión Switch con servidores
 
 Servidor 1
+
+> Default Gateway: 192.168.25.59
 > Ipv4: 192.168.25.60            
 > Subnet mask: 250.250.250.0
 
 Servidor 2
 
+> Default Gateway: 192.168.25.59
 > Ipv4: 192.168.25.61            
 > Subnet mask: 250.250.250.0
+
+Estos números no tienes ninguna intención voluntaria, simplemente son números escogidos basado en el curso de cisco y para la practica.
+
+Adicionalmente también se valido de que cada dispositivo dentro de la casa estuviera conectado. Revisando primero las direcciones de los dispositivos inalámbricos: 
+
+* Dirección de smatPhone: 
+
+> Default Gateway: 192.168.0.1
+> Ipv4: 192.168.0.100            
+> Subnet mask: 250.250.250.0
+
+* Dirección de laptop: 
+
+> Default Gateway: 192.168.0.1
+> Ipv4: 192.168.0.102            
+> Subnet mask: 250.250.250.0
+
+* Dirección PC:
+
+> Default Gateway: 192.168.0.1
+> Ipv4: 192.168.0.101           
+> Subnet mask: 250.250.250.0
+
+Para todos estos tres dispositivos se empleo el concepto DHCP (protocolo de dirección dinámica de host) esto para que cada dispositivo este conectado a una red y se pueda "comunicar" con diferentes dispositivos en la misma red
+
+
 

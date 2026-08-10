@@ -3,7 +3,7 @@
 # Introducción: 
 Para empezar a diseñar una topología red tenemos que estar bien informados que tipo de red vamos a realizar (SOHO, red de negocio o red mundial). En este caso especifico vamos realizar un red Small office ó Home office. Esta se refiere a una red de área local diseñada para pequeñas empresas. Como bien sabemos la familia Smith busca tener conexión tanto por cable como inalámbrica para poder acceder desde cualquier dispositivo que se encuentre en su casa, encajando perfectamente en el modelo que ofrece este tipo de red.
 
-# Parte 1:
+# Parte 1: Reconocimiento de componentes
 
 ### Conceptos claves para la estructuración y diseño de arquitectura: 
 

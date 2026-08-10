@@ -95,7 +95,9 @@ Mi pregunta para ti: ¿ese cable lo pusiste intencionalmente para configurar el 
 Resuelve esos dos puntos y ya puedes pasar a probar el Ping entre los dos entornos.
 
 
+## Juicio sobre la IA: 
 
+La IA fue de gran ayuda no porque no se conocieran conceptos técnicos sobre lo que hay detrás de una red sino por la parte más practica y sin ayudas del packet tracer. Yo personalmente venía de acabar el curso y si bien ya tengo varios conocimientos sobre el aplicativo, la mayoría de las actividades eran guiadas por lo que a la hora de realizar un ejercicio por mi cuenta tuve que recurrir a la IA para recordar esos conceptos que no habían quedado de todo claros.
 
 
 

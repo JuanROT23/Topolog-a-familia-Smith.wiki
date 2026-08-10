@@ -99,3 +99,5 @@ Resuelve esos dos puntos y ya puedes pasar a probar el Ping entre los dos entorn
 
 
 
+
+

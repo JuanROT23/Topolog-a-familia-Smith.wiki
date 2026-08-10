@@ -62,6 +62,39 @@ Para todos estos tres dispositivos se empleo el concepto DHCP (protocolo de dire
 
 **Uso de Claude** (Sonnet 5 - medio): 
 
+> Mensaje propio:
+
+de momento lo tendría así entonces, donde tengo la red SOHO y con ayuda del wirelless router cubro tanto la parte de las conexiones alambricas como las inhalambricas del entorno, este mismo va conectado a la cloud que es como el sistema en general del internet, y por otro lado tenemos el escenario de netflix con sus dos servidores mediados por un switch para que puedan enviar yu recibir información sin problemas de dominio conectados via console a el router principal del entorno y acá es donde entra mi duda porque como hago para que en packet tracer halla otra conexión desde la cloud hasta el router de netflix
+
+<img width="573" height="265" alt="Screenshot 2026-08-10 at 5 00 27 PM" src="https://github.com/user-attachments/assets/93e5b4ee-5a34-4683-b242-304c92469e3c" />
+
+> Respuesta de la IA: 
+
+Vamos con la parte práctica de Packet Tracer, que aquí sí conviene ser directo porque es más manejo de la herramienta que concepto de redes puro. Pero antes de eso, noté dos detalles en tu topología que vale la pena que revises.
+
+Cómo conectar el Cloud-PT con el segundo router (Netflix)
+
+El Cloud-PT en Packet Tracer, por defecto, no siempre trae todos los puertos habilitados o del tipo que necesitas, así que el proceso es:
+
+Haz clic en el Cloud-PT para abrir su ventana de configuración
+Ve a la pestaña Config
+En la sección de puertos (Ports/Interfaces), revisa qué tipos de puerto tiene disponibles (Ethernet, Serial, etc.) y agrega uno nuevo si necesitas otra conexión libre, del mismo tipo que el puerto que vas a usar en tu Router0 de Netflix (por ejemplo, si tu router tiene un puerto FastEthernet libre, agrega un puerto FastEthernet en el Cloud)
+Muy importante en el Cloud-PT: además de agregar el puerto, tienes que ir a la sección de "mapeo" (Port mapping / PT Cloud config) dentro de esa misma configuración, y asociar manualmente ese nuevo puerto con el puerto que ya usaste para conectar al Wireless Router de los Smith. Si no haces este mapeo, el Cloud-PT recibe los datos por un lado pero no sabe que debe reenviarlos hacia el otro puerto, y aunque el cable se vea "conectado" (luces verdes), el tráfico no va a pasar.
+Una vez configurado el puerto y su mapeo, sal de esa ventana y usa el cable correspondiente (cobre si es Ethernet) para conectar físicamente el Router0 (Netflix) al Cloud-PT, igual que hiciste con el Wireless Router.
+
+Ese mapeo interno es el paso que la mayoría de estudiantes olvida, así que revísalo con calma cuando lo hagas.
+
+Dos cosas que noté en tu topología actual
+
+1. La conexión entre el Switch1 y el Router0 (Netflix): tú mismo dijiste "conectados vía consola", y en la imagen ese cable se ve de color distinto (celeste/cyan) al resto de tus conexiones. En Packet Tracer, el cable de consola no transporta tráfico de red, es un cable especial que solo sirve para que un computador acceda a la terminal de configuración del dispositivo (como si conectaras un cable directo para escribirle comandos CLI), no para que pase información entre el switch y el router.
+
+Mi pregunta para ti: ¿ese cable lo pusiste intencionalmente para configurar el router por consola, o crees que en realidad necesitas ahí un cable normal de datos (cobre straight-through) para que el switch y el router se comuniquen en la red? Piensa cuál de las dos cosas necesitas para que los servidores puedan efectivamente enviar tráfico hacia afuera.
+
+2. El TV0: en esta segunda captura, no le veo ninguna línea de conexión (ni cableada ni la punteada inalámbrica que sí tenía Laptop y Smartphone). ¿Se te olvidó conectarlo, o fue una decisión de dejarlo fuera de la topología por ahora?
+
+Resuelve esos dos puntos y ya puedes pasar a probar el Ping entre los dos entornos.
+
+
 
 
 

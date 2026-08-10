@@ -18,12 +18,19 @@ Teniendo en cuenta los componentes necesarios nos dispusimos a identificarlos en
 
 <img width="862" height="394" alt="Screenshot 2026-08-10 at 4 05 00 PM" src="https://github.com/user-attachments/assets/865ac548-9e8b-4b43-aced-58c252b44c8a" />
 
-**Experiencia Luis Bonilla Patino:** En esta parte del laboratorio no solamente nos tenemos que fijar en que queremos hacer sino también en la estructura que conlleva cada escenario. En este caso yo logré identificar la complejidad en una pequeña escala de la diferencia de arquitectura entre una red empresarial como lo puede llegar a ser los servidores de cualquier empresa con una red pequeña. En este proceso no solo comprendí más a fondo el pensamiento que hay detrás de cada topología completa sino también entendí y profundice la información que hay detrás de cada simple modelo de router o switch, ya que como bien se puede observar en la imagen, no es lo mismo utilizar un router para la casa como uno para una planta de servidores ya que a nivel lógico no tendría sentido utilizar un router-switch como el que se empleo para la casa con el mecanismo inalámbrico ya que verdaderamente cada escenario presenta necesidades de capacidad diferentes y dispositivos diferentes por lo que es muy importante tener en cuenta este tipo de conceptos para las topologías simples.
+
+
+***Experiencia Luis Bonilla Patino:
+En esta parte del laboratorio no solamente nos tenemos que fijar en que queremos hacer sino también en la estructura que conlleva cada escenario. En este caso yo logré identificar la complejidad en una pequeña escala de la diferencia de arquitectura entre una red empresarial como lo puede llegar a ser los servidores de cualquier empresa con una red pequeña. En este proceso no solo comprendí más a fondo el pensamiento que hay detrás de cada topología completa sino también entendí y profundice la información que hay detrás de cada simple modelo de router o switch, ya que como bien se puede observar en la imagen, no es lo mismo utilizar un router para la casa como uno para una planta de servidores ya que a nivel lógico no tendría sentido utilizar un router-switch como el que se empleo para la casa con el mecanismo inalámbrico ya que verdaderamente cada escenario presenta necesidades de capacidad diferentes y dispositivos diferentes por lo que es muy importante tener en cuenta este tipo de conceptos para las topologías simples.
 
 **Uso de Claude** (Sonnet 5 - medio): 
-> _Mensaje propio:_ "mira acá escogí los elementos que considero pertinentes para esta entrega."
+> _Mensaje propio:_ 
 
-> _Respuesta de la IA:_ ¡Buena selección! Se nota que entendiste bien la lógica de los 3 entornos. Vamos a revisar lo que tienes y afinar un par de detalles antes de que empieces a conectar cables.
+"mira acá escogí los elementos que considero pertinentes para esta entrega."
+
+> _Respuesta de la IA:_ 
+
+¡Buena selección! Se nota que entendiste bien la lógica de los 3 entornos. Vamos a revisar lo que tienes y afinar un par de detalles antes de que empieces a conectar cables.
 
 Lo que veo bien
 
@@ -39,9 +46,13 @@ Noto que en el lado de los Smith pusiste dos routers: el Router1 (PT8200) y el H
 
 ***
 
-> _Mensaje propio:_ "claro imagino que el otro router debería de estar en el lado de los servidores a lo mejor un servidor por router pero no te podría sustentar la razón, siento que con un router funciona como representación, ahora obviamente creo que en la vida real no funciona tan simple y a lo mejor se usen como hasta 3, uno por cada servidor y otro que conecte los dos servidores"
+> _Mensaje propio:_ 
 
-> _Respuesta de la IA:_ Vas por buen camino en la intuición, pero aquí sí hay una idea que vale la pena corregir antes de que la lleves al simulador, porque te va a ahorrar trabajo innecesario.
+"claro imagino que el otro router debería de estar en el lado de los servidores a lo mejor un servidor por router pero no te podría sustentar la razón, siento que con un router funciona como representación, ahora obviamente creo que en la vida real no funciona tan simple y a lo mejor se usen como hasta 3, uno por cada servidor y otro que conecte los dos servidores"
+
+> _Respuesta de la IA:_ 
+
+Vas por buen camino en la intuición, pero aquí sí hay una idea que vale la pena corregir antes de que la lleves al simulador, porque te va a ahorrar trabajo innecesario.
 
 Sobre "un router por servidor"
 

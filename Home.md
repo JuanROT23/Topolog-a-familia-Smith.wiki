@@ -20,13 +20,15 @@ Teniendo en cuenta los componentes necesarios nos dispusimos a identificarlos en
 
 
 
-***Experiencia Luis Bonilla Patino:
+### Experiencia Luis Bonilla Patino:
 En esta parte del laboratorio no solamente nos tenemos que fijar en que queremos hacer sino también en la estructura que conlleva cada escenario. En este caso yo logré identificar la complejidad en una pequeña escala de la diferencia de arquitectura entre una red empresarial como lo puede llegar a ser los servidores de cualquier empresa con una red pequeña. En este proceso no solo comprendí más a fondo el pensamiento que hay detrás de cada topología completa sino también entendí y profundice la información que hay detrás de cada simple modelo de router o switch, ya que como bien se puede observar en la imagen, no es lo mismo utilizar un router para la casa como uno para una planta de servidores ya que a nivel lógico no tendría sentido utilizar un router-switch como el que se empleo para la casa con el mecanismo inalámbrico ya que verdaderamente cada escenario presenta necesidades de capacidad diferentes y dispositivos diferentes por lo que es muy importante tener en cuenta este tipo de conceptos para las topologías simples.
 
 **Uso de Claude** (Sonnet 5 - medio): 
 > _Mensaje propio:_ 
 
 "mira acá escogí los elementos que considero pertinentes para esta entrega."
+
+<img width="463" height="222" alt="Screenshot 2026-08-10 at 4 24 00 PM" src="https://github.com/user-attachments/assets/a315e72f-f372-4ab5-9bd7-598c48c54d17" />
 
 > _Respuesta de la IA:_ 
 

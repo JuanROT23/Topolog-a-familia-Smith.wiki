@@ -19,7 +19,7 @@ Estos tres elementos no solo nos ayudaban a conectar los dispositivos de la casa
 
 Una vez encontrado los datos claves procedimos a incorporar cada componente en nuestra hoja de packet tracer: 
 
-<img width="662" height="343" alt="Screenshot 2026-08-12 at 7 12 29 PM" src="https://github.com/user-attachments/assets/2aaea931-0b8f-4f55-a6b4-50d6966f6244" />
+<img width="669" height="369" alt="Screenshot 2026-08-12 at 7 35 55 PM" src="https://github.com/user-attachments/assets/49ce108d-d73a-48b6-811e-71e99b67af8d" />
 
 En este primer acercamiento con el diseño identificamos varios factores de los escenario: 
 

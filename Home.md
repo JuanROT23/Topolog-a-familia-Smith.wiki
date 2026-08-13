@@ -13,6 +13,10 @@ Nuestro primer acercamiento fue en pensar acerca de como esta estructurada una r
 
 Estos tres elementos no solo nos ayudaban a conectar los dispositivos de la casa de los Smith sino también a entender el flujo de manejo de datos (modelos OSI - TCP/IP). Identificamos que por parte Cisco íbamos a hacer una estructuración más enfocada en 3 de las 7 capas. La capa 3 (direcciones lógicas), esta capa es fundamental porque es el inicio de todo nuestro flujo de los datos, acá llega tanto la data como la información de estas direcciones IP de destino y de origen. Seguidamente encontramos la capa 2 (direcciones físicas), en esta capa se añaden los encabezados de las direcciones MAC, que van directamente ubicadas en el hardware de cada dispositivo, esta capa es esencial también porque nos va ayudar a transmitir los datos entre dispositivos antes de llegar a la dirección final, y aunque no aplique para el laboratorio también se trabaja la detección de errores o el trailer. Finalmente encontramos la capa física, esta capa solamente va a representar las señales en bits u ondas por donde viajara nuestra data; para el caso concreto del laboratorio no la veremos tan plasmada, sin embargo es importante tenerla en cuenta a la hora de validar el flujo de nuestra data.
 
+
+***
+
+
 Una vez encontrado los datos claves procedimos a incorporar cada componente en nuestra hoja de packet tracer: 
 
 <img width="662" height="343" alt="Screenshot 2026-08-12 at 7 12 29 PM" src="https://github.com/user-attachments/assets/2aaea931-0b8f-4f55-a6b4-50d6966f6244" />
@@ -23,6 +27,10 @@ En este primer acercamiento con el diseño identificamos varios factores de los 
 2. Computadora portátil
 3. Celular
 4. Servidores
+
+
+***
+
 
 ## Acta 1: Inicio 
 

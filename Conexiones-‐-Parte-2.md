@@ -12,6 +12,8 @@ En este caso tomamos en cuenta un video [6], donde nos da más que nada una orie
 
 1. Conectamos con un cable serial los routers con nuestra CLOUD-PT
 2. Conectamos con un cable de cobre directo los siguientes elementos: 
+
                                    * Routers con switches 
+
                                    * Switches con punto de acceso y dispositivos conectado por cable
 

@@ -17,3 +17,20 @@ En este caso tomamos en cuenta un video [6], donde nos da más que nada una orie
 
                                    * Switches con punto de acceso y dispositivos conectado por cable
 
+
+***
+
+
+Una vez conectado cada dispositivo identificamos que teníamos ahora que configurar cada dirección ip (esto para que cada dispositivo pueda realizar el proceso de las capa 3 sin ningún problema). Definimos dos redes. 
+
+> Red de la casa:
+
+192.168.1.1
+
+> Red de los servidores:
+
+200.100.50.1
+
+Por parte de los servidores se les asigno una dirección acorde teniendo en cuenta su res padre y por parte de la casa cada dispositivo se configuro con una DHCP [5]. El DHCP se basa en un protocolo de direcciones dinámicas del host, esto para no tener que andar asignando a cada rato una dirección a nuestros dispositivos, tanto cableados como inalámbricos, y solamente le asigna una dirección IP dinámica teniendo en cuenta la red padre.
+
+Adicionalmente hay que destacar que le asignamos a todos los dispositivos una mascara 

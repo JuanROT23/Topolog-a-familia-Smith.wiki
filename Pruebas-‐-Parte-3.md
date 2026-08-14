@@ -46,17 +46,13 @@ Para verificar esto de manera visual y ver que el flujo de datos cumple el model
 
 
 
-
-
-
-
 ***
 
 3. Prueba de navegación Web:
 
-Por último, queríamos validar que se cumpla lo que pedía Juanita Smith y su familia, navegar por el sitio web de netflix.com desde la casa. Para ello en el navegador colocamos http://netflix.com. 
+Por último, queríamos validar que se cumpla lo que pedía Juanita Smith y su familia, navegar por el sitio web de "netflix.com" desde la casa. 
 
-(FALTAAAAAAAA explicar los del DNS)
+Para verificar esto, en el PC abrimos el Web browser (navegador web) y en la URL ponemos http://netflix.com. La página respondió correctamente ya que devolvió la respuesta del servidor previamente configurado con el servicio HTTP. Con esto también validamos que la configuración del DNS fue exitosa, pues el dominio fue traducido a la IP 200.100.50.1 del servidor.
 
 <img width="921" height="480" alt="image" src="https://github.com/user-attachments/assets/dc466a30-f850-4093-8721-4cee06261c04" />
 
@@ -68,11 +64,12 @@ Por último, queríamos validar que se cumpla lo que pedía Juanita Smith y su f
 
 
 
-[8] CCNA desde Cero. Protocolo de Resolución de Direcciones (ARP). Disponible en: https://ccnadesdecero.es/protocolo-resolucion-direcciones-arp/
+[8] CCNA desde Cero. Protocolo de Resolución de Direcciones (ARP). https://ccnadesdecero.es/protocolo-resolucion-direcciones-arp/
 
-[9] https://jumpcloud.com/it-index/what-is-an-icmp-echo-request
+[9] jumpcloud. What Is an ICMP Echo Request?
+https://jumpcloud.com/it-index/what-is-an-icmp-echo-request
 
-[7] CCNA desde Cero. Qué es Ping y Cómo Funciona Ping en Cisco. Disponible en: https://ccnadesdecero.com/curso/ping/
+[7] CCNA desde Cero. Qué es Ping y Cómo Funciona Ping en Cisco. https://ccnadesdecero.com/curso/ping/
 
 
 

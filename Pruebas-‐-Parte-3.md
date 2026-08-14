@@ -12,5 +12,14 @@ Primero, quisimos verificar que cada host dentro de la red de la casa Smith haya
 
 <img width="921" height="491" alt="image" src="https://github.com/user-attachments/assets/2d677571-6fe6-4d84-88f8-37693f929aec" />
 
+<img width="921" height="486" alt="image" src="https://github.com/user-attachments/assets/1e6d07b7-de64-4a59-965f-cf2dac6d964f" />
+
+Con los resultados se confirma que los dispositivos conocen la dirección de la puerta de enlace o "gateway" [7]. Con esto, cada host podrá enviar paquetes de una red de área local a otra.
+
+
+
+
+7: https://www.juniper.net/documentation/mx/es/software/junos/subscriber-mgmt-access/topics/topic-map/wifi-access-gateways.html
+
 
 

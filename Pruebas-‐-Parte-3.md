@@ -48,7 +48,7 @@ Por último, queríamos validar que se cumpla lo que pedía Juanita Smith y su f
 
 
 
-7: https://www.juniper.net/documentation/mx/es/software/junos/subscriber-mgmt-access/topics/topic-map/wifi-access-gateways.html
+7 (cambiar despues): https://www.juniper.net/documentation/mx/es/software/junos/subscriber-mgmt-access/topics/topic-map/wifi-access-gateways.html
 
 
 

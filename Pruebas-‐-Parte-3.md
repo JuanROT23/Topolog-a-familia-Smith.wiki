@@ -2,9 +2,13 @@
 
 Después de implementar la topología y haber verificado que el diseño este bien configurado, empezamos a validar el proceso. La idea es comprobar que cualquier dispositivo que está dentro de la red LAN de la casa de los Smith pueda comunicarse con el servidor o centro de datos de Netflix, verificando que el flujo de datos siga el modelo OSI/TCP-IP. Para lograr esto, la validación la separamos en tres partes: 
 
--Verificar el direccionamiento de la IP y probar conectividad con el comando "ping".
--Analizar el recorrido de los paquetes utilizando el modo simulación.
--Probar la conectividad haciendo uso del Web Browser
+* Verificar el direccionamiento de la IP y probar conectividad con el comando "ping".
+* Analizar el recorrido de los paquetes utilizando el modo simulación.
+* Probar la conectividad haciendo uso del Web Browser
+
+
+***
+
 
 1. Direccionamiento IP y conectividad con ping:
 

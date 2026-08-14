@@ -27,6 +27,10 @@ Con los resultados se confirma que los dispositivos conocen la dirección de la 
 
 2. Recorrido de un PDU en el modo simulación:
 
+Para verificar esto de manera visual y ver que el flujo de datos cumple el modelo OSI/TCP-IP, nosotros utilizamos la herramienta de Packet Tracer para generar PDU simples en el modo simulación. Para ello colocamos uno desde el PC y otro en el Server0, así observamos el recorrido del paquete y cómo cambia la información y las capas utilizadas en cada elemento de la topología.
+
+* En el PC
+
 
 
 

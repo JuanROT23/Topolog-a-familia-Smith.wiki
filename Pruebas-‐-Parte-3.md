@@ -38,7 +38,10 @@ Por último, queríamos validar que se cumpla lo que pedía Juanita Smith y su f
 
 (FALTAAAAAAAA explicar los del DNS)
 
+<img width="921" height="480" alt="image" src="https://github.com/user-attachments/assets/dc466a30-f850-4093-8721-4cee06261c04" />
 
+
+***
 
 
 
@@ -49,3 +52,9 @@ Por último, queríamos validar que se cumpla lo que pedía Juanita Smith y su f
 
 
 
+
+***
+
+Experiencia de Juan Esteban Bustos:
+
+ajdhañ

@@ -18,7 +18,12 @@ Primero, quisimos verificar que cada host dentro de la red de la casa Smith haya
 
 <img width="921" height="486" alt="image" src="https://github.com/user-attachments/assets/1e6d07b7-de64-4a59-965f-cf2dac6d964f" />
 
-Con los resultados se confirma que los dispositivos conocen la dirección de la puerta de enlace o "gateway" [7]. Con esto, cada host podrá enviar paquetes de una red de área local a otra.
+
+Con los resultados se confirma que los dispositivos conocen la dirección de la puerta de enlace o "gateway" [7]. Con esto, cada host podrá enviar paquetes de una red de área local a otra. Con el comando "ping" utilizado tanto en el PC como en el Smartphone, confirma que hay conectividad con la red de servidores ya que el 100% de los paquetes son recibidos exitosamente. 
+
+2. Recorrido de un PDU en el modo simulación:
+
+
 
 
 

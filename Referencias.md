@@ -11,3 +11,11 @@
 [5] “What is DHCP?,” Akamai. https://www.akamai.com/es/glossary/what-is-dhcp
 
 [6] Ramírez Pérez Harol Manuel, “CISCO PACKET TRACER - TUTORIAL PARA CONECTAR EQUIPOS CON UN SWITCH, ROUTER y CLOUD (NUBE),” YouTube. Nov. 30, 2022. [Online]. Available: https://www.youtube.com/watch?v=gMCzE0ZAroM
+
+[7] CCNA desde Cero. Qué es Ping y Cómo Funciona Ping en Cisco. https://ccnadesdecero.com/curso/ping/
+
+[8] CCNA desde Cero. Protocolo de Resolución de Direcciones (ARP). https://ccnadesdecero.es/protocolo-resolucion-direcciones-arp/
+
+[9] jumpcloud. What Is an ICMP Echo Request?
+https://jumpcloud.com/it-index/what-is-an-icmp-echo-request
+

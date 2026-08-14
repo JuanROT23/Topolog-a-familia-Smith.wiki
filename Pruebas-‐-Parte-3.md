@@ -57,21 +57,6 @@ Para verificar esto, en el PC abrimos el Web browser (navegador web) y en la URL
 <img width="921" height="480" alt="image" src="https://github.com/user-attachments/assets/dc466a30-f850-4093-8721-4cee06261c04" />
 
 
-***
-
-
-
-
-
-
-[8] CCNA desde Cero. Protocolo de Resolución de Direcciones (ARP). https://ccnadesdecero.es/protocolo-resolucion-direcciones-arp/
-
-[9] jumpcloud. What Is an ICMP Echo Request?
-https://jumpcloud.com/it-index/what-is-an-icmp-echo-request
-
-[7] CCNA desde Cero. Qué es Ping y Cómo Funciona Ping en Cisco. https://ccnadesdecero.com/curso/ping/
-
-
 
 ***
 

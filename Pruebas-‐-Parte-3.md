@@ -21,7 +21,7 @@ Primero, quisimos verificar que cada host dentro de la red de la casa Smith haya
 
 Con los resultados se confirma que los dispositivos conocen la dirección de la puerta de enlace o "gateway". Con esto, cada host podrá enviar paquetes de una red de área local a otra. 
 
-Al usar por primera vez el comando "ping", se observó que tres de los cuatro paquetes llegaron correctamente. Esto no nos indica que haya una falla en la red o en la topología, es un comportamiento normal debido al protocolo ARP. Para poder encapsular el mensaje en una trama, cada dispositivo tiene que conocer la dirección MAC del siguiente salto, el cual se logra con una solicitud ARP [7]. Al volver a poner el mismo comando inmediatamente después tanto en el PC como en el Smartphone, los cuatro paquetes son recibidos, confirmando que hay conectividad con la red de servidores ya que el 100% de los paquetes son recibidos exitosamente. 
+Al usar por primera vez el comando "ping" [7], se observó que tres de los cuatro paquetes llegaron correctamente. Esto no nos indica que haya una falla en la red o en la topología, es un comportamiento normal debido al protocolo ARP. Para poder encapsular el mensaje en una trama, cada dispositivo tiene que conocer la dirección MAC del siguiente salto, el cual se logra con una solicitud ARP [8]. Al volver a poner el mismo comando inmediatamente después tanto en el PC como en el Smartphone, los cuatro paquetes son recibidos, confirmando que hay conectividad con la red de servidores ya que el 100% de los paquetes son recibidos exitosamente. 
 
 
 ***
@@ -31,7 +31,15 @@ Al usar por primera vez el comando "ping", se observó que tres de los cuatro pa
 
 Para verificar esto de manera visual y ver que el flujo de datos cumple el modelo OSI/TCP-IP, nosotros utilizamos la herramienta de Packet Tracer para generar PDU simples en el modo simulación. Para ello colocamos uno desde el PC y otro en el Server0, así observamos el recorrido del paquete y cómo cambia la información y las capas utilizadas en cada elemento de la topología.
 
-* En el PC
+* En el PC, al hacer ping se hace un mensaje ICMP Echo Request [9] que es encapsulado en un encabezado IP. Luego, se envía hacia la dirección MAC de su gateway (Comportamiento de capa tres).
+
+* En el switch, se recibe la trama y luego la reenvía sin cambiar el encabezado IP ni el mensaje. Esto es porque el switch maneja solo la capa dos, es decir, solo funciona con las direcciones MAC para decidir por cual puerto se reenvía.
+
+* En el router el encabezado de capa dos cambia, ya que el paquete se re-encapsula para poder ser transferido por el cable serial hacia la nube (ISP). Aquí demostramos que el modelo OSI/TCP-IP funciona, pues la IP (capa tres) garantiza que el paquete llegue al destino y el encabezado (capa dos) cambia en cada salto según el medio físico que se esté utilizando.
+
+* Por último en el Servidor se recibe la solicitud
+
+
 
 
 
@@ -54,8 +62,11 @@ Por último, queríamos validar que se cumpla lo que pedía Juanita Smith y su f
 
 
 
-[7] CCNA desde Cero. Protocolo de Resolución de Direcciones (ARP). Disponible en: https://ccnadesdecero.es/protocolo-resolucion-direcciones-arp/
+[8] CCNA desde Cero. Protocolo de Resolución de Direcciones (ARP). Disponible en: https://ccnadesdecero.es/protocolo-resolucion-direcciones-arp/
 
+[9] https://jumpcloud.com/it-index/what-is-an-icmp-echo-request
+
+[7] CCNA desde Cero. Qué es Ping y Cómo Funciona Ping en Cisco. Disponible en: https://ccnadesdecero.com/curso/ping/
 
 
 

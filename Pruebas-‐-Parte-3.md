@@ -19,7 +19,9 @@ Primero, quisimos verificar que cada host dentro de la red de la casa Smith haya
 <img width="921" height="486" alt="image" src="https://github.com/user-attachments/assets/1e6d07b7-de64-4a59-965f-cf2dac6d964f" />
 
 
-Con los resultados se confirma que los dispositivos conocen la dirección de la puerta de enlace o "gateway" [7]. Con esto, cada host podrá enviar paquetes de una red de área local a otra. Con el comando "ping" utilizado tanto en el PC como en el Smartphone, confirma que hay conectividad con la red de servidores ya que el 100% de los paquetes son recibidos exitosamente. 
+Con los resultados se confirma que los dispositivos conocen la dirección de la puerta de enlace o "gateway". Con esto, cada host podrá enviar paquetes de una red de área local a otra. 
+
+Al usar por primera vez el comando "ping", se observó que tres de los cuatro paquetes llegaron correctamente. Esto no nos indica que haya una falla en la red o en la topología, es un comportamiento normal debido al protocolo ARP. Para poder encapsular el mensaje en una trama, cada dispositivo tiene que conocer la dirección MAC del siguiente salto, el cual se logra con una solicitud ARP [7]. Al volver a poner el mismo comando inmediatamente después tanto en el PC como en el Smartphone, los cuatro paquetes son recibidos, confirmando que hay conectividad con la red de servidores ya que el 100% de los paquetes son recibidos exitosamente. 
 
 
 ***
@@ -52,7 +54,7 @@ Por último, queríamos validar que se cumpla lo que pedía Juanita Smith y su f
 
 
 
-7 (cambiar despues): https://www.juniper.net/documentation/mx/es/software/junos/subscriber-mgmt-access/topics/topic-map/wifi-access-gateways.html
+[7] CCNA desde Cero. Protocolo de Resolución de Direcciones (ARP). Disponible en: https://ccnadesdecero.es/protocolo-resolucion-direcciones-arp/
 
 
 

@@ -21,7 +21,24 @@ Primero, quisimos verificar que cada host dentro de la red de la casa Smith haya
 
 Con los resultados se confirma que los dispositivos conocen la dirección de la puerta de enlace o "gateway" [7]. Con esto, cada host podrá enviar paquetes de una red de área local a otra. Con el comando "ping" utilizado tanto en el PC como en el Smartphone, confirma que hay conectividad con la red de servidores ya que el 100% de los paquetes son recibidos exitosamente. 
 
+
+***
+
+
 2. Recorrido de un PDU en el modo simulación:
+
+
+
+
+***
+
+3. Prueba de navegación Web:
+
+Por último, queríamos validar que se cumpla lo que pedía Juanita Smith y su familia, navegar por el sitio web de netflix.com desde la casa. Para ello en el navegador colocamos http://netflix.com. 
+
+(FALTAAAAAAAA explicar los del DNS)
+
+
 
 
 

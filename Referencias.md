@@ -9,3 +9,5 @@
 [4] Amazon Web Services, “¿Qué es el modelo OSI?,” Amazon Web Services, Inc. https://aws.amazon.com/es/what-is/osi-model/
 
 [5] “What is DHCP?,” Akamai. https://www.akamai.com/es/glossary/what-is-dhcp
+
+[6] Ramírez Pérez Harol Manuel, “CISCO PACKET TRACER - TUTORIAL PARA CONECTAR EQUIPOS CON UN SWITCH, ROUTER y CLOUD (NUBE),” YouTube. Nov. 30, 2022. [Online]. Available: https://www.youtube.com/watch?v=gMCzE0ZAroM

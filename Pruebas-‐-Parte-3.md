@@ -37,7 +37,7 @@ Para verificar esto de manera visual y ver que el flujo de datos cumple el model
 
 * En el router el encabezado de capa dos cambia, ya que el paquete se re-encapsula para poder ser transferido por el cable serial hacia la nube (ISP). Aquí demostramos que el modelo OSI/TCP-IP funciona, pues la IP (capa tres) garantiza que el paquete llegue al destino y el encabezado (capa dos) cambia en cada salto según el medio físico que se esté utilizando.
 
-* Por último en el Servidor se recibe la solicitud
+* Por último en el Servidor se recibe la solicitud y con la información del PDU implementado se puede observar que la respuesta es un mensaje ICMP Echo Reply pero con la IP de origen y la de destino intercambiadas. Con esto nos damos cuenta que el servidor procesó la solicitud y dio una respuesta que es válida.
 
 
 

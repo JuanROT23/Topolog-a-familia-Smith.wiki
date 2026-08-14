@@ -32,9 +32,6 @@ En este primer acercamiento con el diseño identificamos varios factores de los 
 
 ***
 
-
-## Acta 1: Inicio 
-
 **Experiencia Juan David Ortiz**
 
 En esta primera fase no solo identificamos componentes porque si, sino identificamos flujo de información. Como bien lo habíamos hablado en clase empeñamos conceptos de topologías de redes LAN (local) y sobre todo identificamos las fases y los niveles - capas de todo el flujo de información. Si bien no llevamos avances significativos, definimos la base nuestro mapa, por lo que lo que queda más adelante sería identificar conexiones y algunas configuraciones. 

@@ -31,6 +31,9 @@ Al usar por primera vez el comando "ping" [7], se observó que tres de los cuatr
 
 Para verificar esto de manera visual y ver que el flujo de datos cumple el modelo OSI/TCP-IP, nosotros utilizamos la herramienta de Packet Tracer para generar PDU simples en el modo simulación. Para ello colocamos uno desde el PC y otro en el Server0, así observamos el recorrido del paquete y cómo cambia la información y las capas utilizadas en cada elemento de la topología.
 
+<img width="1650" height="797" alt="image" src="https://github.com/user-attachments/assets/bebb94ce-416d-48e0-8b28-020cd1c84981" />
+
+
 * En el PC, al hacer ping se hace un mensaje ICMP Echo Request [9] que es encapsulado en un encabezado IP. Luego, se envía hacia la dirección MAC de su gateway (Comportamiento de capa tres).
 
 * En el switch, se recibe la trama y luego la reenvía sin cambiar el encabezado IP ni el mensaje. Esto es porque el switch maneja solo la capa dos, es decir, solo funciona con las direcciones MAC para decidir por cual puerto se reenvía.
@@ -38,6 +41,9 @@ Para verificar esto de manera visual y ver que el flujo de datos cumple el model
 * En el router el encabezado de capa dos cambia, ya que el paquete se re-encapsula para poder ser transferido por el cable serial hacia la nube (ISP). Aquí demostramos que el modelo OSI/TCP-IP funciona, pues la IP (capa tres) garantiza que el paquete llegue al destino y el encabezado (capa dos) cambia en cada salto según el medio físico que se esté utilizando.
 
 * Por último en el Servidor se recibe la solicitud y con la información del PDU implementado se puede observar que la respuesta es un mensaje ICMP Echo Reply pero con la IP de origen y la de destino intercambiadas. Con esto nos damos cuenta que el servidor procesó la solicitud y dio una respuesta que es válida.
+
+<img width="592" height="595" alt="image" src="https://github.com/user-attachments/assets/934925f5-c720-4d26-94a1-8cbcff79ad8e" />
+
 
 
 

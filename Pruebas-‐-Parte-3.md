@@ -69,7 +69,7 @@ Para verificar esto, en el PC abrimos el Web browser (navegador web) y en la URL
 **Personas implicadas: ** Juan Esteban Bustos
 
 
-### Registro de actividades:
+## Registro de actividades:
 **1. Adquir conocimientos:** Se investigo y se consultó los métodos mas efectivos para validar que los datos sean transferidos correctamente de una red a otra. 
 **Hora:** 1:00pM - 4:00PM
 **Estado:** Finalizado
@@ -91,9 +91,13 @@ Para verificar esto, en el PC abrimos el Web browser (navegador web) y en la URL
 
 
 ### Decisiones tomadas: 
-**Decisión 1:** 
-> **Justificación:** 
-> **Aprobado por:** 
+**Decisión 1:** Utilizar el comando ping, el navegador web y el modo Simulación como métodos principales de verificación.
+> **Justificación:** En conjunto permiten validar tanto la conectividad real  como el comportamiento capa por capa del modelo OSI/TCP-IP.
+
+**Decisión 2:** Grabar un video de sustentación de máximo 5 minutos.
+> **Justificación:** Acordamos que el 14 de agosto íbamos a  complementar el informe (Wiki) con una demostración práctica y oral del diseño y su validación. Se decidió hacer el video por separado y luego juntar los videos para mayor flexibilidad y disposición del tiempo.
+> **Aprobado por:** Juan David Ortiz, Juan Esteban Bustos y Luis Felipe Bonilla
+
 ### Novedades
 **Novedad 1:** 
 > Solución:

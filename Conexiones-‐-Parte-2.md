@@ -59,14 +59,17 @@ Realizar la conexión física de todos los dispositivos, configurar las direccio
 Registro de actividades:
 
 1. Cableado de los componentes: Basándome en la topología definida y los videos de apoyo, conecté los dispositivos usando cables seriales para la WAN (nube) y cables de cobre directos para la LAN.
+
 Hora: 6:00 PM - 6:40 PM
 Estado: Finalizado
 
 2. Asignación de IPs y configuración de servidores: Configuré las direcciones IP de los routers y monté el servidor web de Netflix. Adicionalmente, agregué un servidor DNS y un servidor DHCP en la red de la casa para automatizar la entrega de IPs.
+
 Hora: 7:00 PM - 8:10 PM
 Estado: Finalizado
 
 3. Configuración de Nube y Rutas: Configuramos el Frame Relay en la nube central y creamos las rutas estáticas en los routers para que los paquetes sepan cómo llegar a su destino.
+
 Hora: 8:50 PM - 9:30 PM
 Estado: Finalizado
 

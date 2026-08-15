@@ -19,3 +19,8 @@
 [9] jumpcloud. What Is an ICMP Echo Request?
 https://jumpcloud.com/it-index/what-is-an-icmp-echo-request
 
+[10] "Domain Name System (DNS): Qué es y cómo funciona," Cloudflare. https://www.cloudflare.com/es-es/learning/dns/what-is-dns/
+
+[11] "Enrutamiento estático vs. dinámico," Cisco Networking Academy. https://www.netacad.com/
+
+[12] Yolo Android, "Tutorial de Configuración de Frame Relay en Packet Tracer," YouTube. Sep. 28, 2021. [Online]. Available: https://youtu.be/80K5kpoFaoc?si=oBSegHc3aWJ9h1-r

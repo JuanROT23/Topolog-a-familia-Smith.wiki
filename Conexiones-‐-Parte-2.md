@@ -50,7 +50,7 @@ Lugar: Trabajo individual (Casa)
 
 Personas implicadas:
 
-    Luis Felipe Bonilla Patiño
+Luis Felipe Bonilla Patiño
 
 Objetivo del día:
 

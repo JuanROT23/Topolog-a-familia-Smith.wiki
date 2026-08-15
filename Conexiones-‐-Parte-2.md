@@ -1,10 +1,10 @@
-# Conexiones-Parte 2: 
+# Conexiones y Configuración Lógica - Parte 2: 
 
-Para el inicio de este apartado intentamos identificar cuál es la mejor forma de hacer las conexiones usando los componentes que tenemos. 
+Para el inicio de este apartado intentamos identificar cuál es la mejor forma de hacer las conexiones físicas usando los componentes que sacamos en la primera fase.
 
-Nosotros ya sabíamos que parte debía estar conectada entre sí, sin embargo teníamos dudas frente a que tipo de cable se tenia que utilizar (evidentemente acá en packet tracer si bien se puede diseñar en base de factores del entorno como puede ser la interferencia, no tomamos en cuenta este tipo de posibles factores en este laboratorio). 
+Nosotros ya sabíamos qué partes debían estar conectadas entre sí; sin embargo, teníamos dudas frente a qué tipo de cable se tenía que utilizar (evidentemente acá en Packet Tracer, si bien se puede diseñar con base en factores del entorno como la interferencia, no tomamos en cuenta este tipo de posibles factores físicos en este laboratorio).
 
-En este caso tomamos en cuenta un video [6], donde nos da más que nada una orientación de como debemos conectar cada dispositivo en nuestro laboratorio. 
+En este caso tomamos en cuenta un video [6], donde nos da más que nada una orientación de cómo debemos conectar cada dispositivo en nuestro laboratorio.
 
 <img width="1085" height="352" alt="Screenshot 2026-08-13 at 10 53 43 AM" src="https://github.com/user-attachments/assets/05015ca2-6cf1-4b19-98e9-36461d17ab72" />
 

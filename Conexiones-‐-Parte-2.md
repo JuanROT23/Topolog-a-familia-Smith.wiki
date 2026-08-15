@@ -106,3 +106,25 @@ Grabación del video explicativo y sustentación del laboratorio.
 ### Validación y revisión:
 
 Juan David Ortiz Rendón.
+
+## Declaración de Uso de Inteligencia Artificial (IA)
+
+En cumplimiento con las directrices del laboratorio, el equipo declara el uso de herramientas de Inteligencia Artificial como apoyo técnico y de redacción para la Fase 2 del reto.
+
+1) IA Consultada
+
+Se utilizó Gemini (modelo de Google) como asistente técnico y de estructuración de texto.
+
+2) Transcripción de instrucciones enviadas (Prompts clave)
+
+Para obtener asistencia técnica sobre temas que aún no se habían profundizado en clase (como enrutamiento y configuración de la nube) y para mantener la coherencia en la redacción de la Wiki.
+
+3) Validación de la veracidad y aplicación en Cisco Packet Tracer
+
+El equipo no copió la información de manera automática, sino que validó la asistencia de la IA mediante un proceso empírico de prueba y error en el simulador de la siguiente manera:
+
+Servicios (DHCP y DNS): La IA nos sugirió que, para evitar comandos complejos de CLI (interfaz de línea de comandos) en el router, levantáramos un servidor dedicado para el DHCP en la casa y otro para el DNS en Netflix. Validamos esto encendiendo los servicios gráficamente y comprobando en la pestaña IP Configuration de la PC0 y el Smartphone0 que, efectivamente, recibían las IPs de forma automática.
+
+Configuración de la Nube (Frame Relay): La IA nos indicó cómo configurar los DLCIs en el objeto Cloud-PT para conectar los puertos seriales. Al darnos cuenta de que la opción gráfica para cambiar la encapsulación no aparecía en los puertos Serial 2/0 de nuestros routers, la IA nos guió para usar el comando específico encapsulation frame-relay en el CLI.
+
+Verificación final: Toda la teoría proporcionada por la IA fue comprobada cuando el equipo realizó un ping exitoso desde la red de la casa hasta el servidor web, y cuando el navegador de la PC0 logró resolver y abrir el dominio netflix.com, demostrando que las rutas estáticas y el protocolo Frame Relay estaban correctamente aplicados en nuestra topología.

@@ -42,7 +42,11 @@ Finalmente, como la información debía viajar de la red de la casa hasta la red
 
 <img width="863" height="493" alt="cloud" src="https://github.com/user-attachments/assets/e9e80f75-dfcf-436f-a63f-3e2570a88104" />
 
-Acta 2: Implementación y Configuración
+
+***
+
+
+### Acta 2: Implementación y Configuración
 
 Fecha: 11 de agosto de 2026
 

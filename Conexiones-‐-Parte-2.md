@@ -30,4 +30,5 @@ Una vez conectado cada dispositivo de forma física, identificamos que ahora ten
 
 Por parte de Netflix, a los servidores se les asignó una dirección estática acorde a su red. Además, tomamos una decisión de diseño importante: separamos el servicio en dos servidores. Uno exclusivamente para alojar la página Web (HTTP) y otro que funciona como servidor DNS. El DNS es vital porque es el directorio que se encarga de traducir el nombre netflix.com a la dirección IP del servidor web para que la familia pueda acceder fácilmente.
 
-<img width="1288" height="737" alt="DNS" src="https://github.com/user-attachments/assets/96174205-6768-46c2-9d6f-3785b9b50edb" />
+<img width="862" height="493" alt="DNS" src="https://github.com/user-attachments/assets/9c8e0aef-1255-4f85-8be9-f4f00ce3d22c" />
+

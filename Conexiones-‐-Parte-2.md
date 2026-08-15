@@ -52,15 +52,15 @@ Fecha: 11 de agosto de 2026
 
 Lugar: Trabajo individual (Casa)
 
-Personas implicadas:
+## Personas implicadas:
 
 Luis Felipe Bonilla Patiño
 
-Objetivo del día:
+## Objetivo del día:
 
 Realizar la conexión física de todos los dispositivos, configurar las direcciones IP (Capa 3) y levantar los servicios necesarios (Nube, DNS, DHCP) para que las dos redes se puedan comunicar.
 
-Registro de actividades:
+## Registro de actividades:
 
 1. Cableado de los componentes: Basándome en la topología definida y los videos de apoyo, conecté los dispositivos usando cables seriales para la WAN (nube) y cables de cobre directos para la LAN.
 
@@ -77,24 +77,32 @@ Estado: Finalizado
 Hora: 8:50 PM - 9:30 PM
 Estado: Finalizado
 
-Decisiones tomadas:
+## Decisiones tomadas:
 
-Decisión 1: Agregar servidores dedicados para DHCP y DNS, además de configurar Frame Relay en la nube.
+### Decisión 1: 
 
-Justificación: Como aún no hemos profundizado en estos temas en clase, separarlos en servidores gráficos facilitaba mucho el trabajo sin depender de tantos comandos de consola en los routers. Para la nube, fue necesario investigar para que funcionara como un Internet real.
+Agregar servidores dedicados para DHCP y DNS, además de configurar Frame Relay en la nube.
+
+## Justificación: 
+
+Como aún no hemos profundizado en estos temas en clase, separarlos en servidores gráficos facilitaba mucho el trabajo sin depender de tantos comandos de consola en los routers. Para la nube, fue necesario investigar para que funcionara como un Internet real.
 Aprobado por: Luis Felipe Bonilla Patiño
 
-Novedades
+## Novedades
 
-Novedad 1: Al intentar configurar la Nube (Frame Relay), la interfaz gráfica de Packet Tracer no me dejaba cambiar la encapsulación de los puertos seriales en los routers.
+### Novedad 1: 
 
-Solución: Consulté con inteligencia artificial (Gemini) y tutoriales, donde entendí que tocaba entrar a la pestaña CLI del router y escribir el comando encapsulation frame-relay directamente en la interfaz.
+Al intentar configurar la Nube (Frame Relay), la interfaz gráfica de Packet Tracer no me dejaba cambiar la encapsulación de los puertos seriales en los routers.
 
-Pendientes:
+### Solución: 
+
+Consulté con inteligencia artificial (Gemini) y tutoriales, donde entendí que tocaba entrar a la pestaña CLI del router y escribir el comando encapsulation frame-relay directamente en la interfaz.
+
+## Pendientes:
 
 Pruebas de funcionalidad y simulación de envío de paquetes (Asignado a: Juan Esteban Bustos Marín).
 Grabación del video explicativo y sustentación del laboratorio.
 
-Validación y revisión:
+## Validación y revisión:
 
 Juan David Ortiz Rendón.

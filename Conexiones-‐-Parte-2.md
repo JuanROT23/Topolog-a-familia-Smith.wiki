@@ -74,20 +74,19 @@ Decisiones tomadas:
 
 Decisión 1: Agregar servidores dedicados para DHCP y DNS, además de configurar Frame Relay en la nube.
 
-    Justificación: Como aún no hemos profundizado en estos temas en clase, separarlos en servidores gráficos facilitaba mucho el trabajo sin depender de tantos comandos de consola en los routers. Para la nube, fue necesario investigar para que funcionara como un Internet real.
-    Aprobado por: Luis Felipe Bonilla Patiño
+Justificación: Como aún no hemos profundizado en estos temas en clase, separarlos en servidores gráficos facilitaba mucho el trabajo sin depender de tantos comandos de consola en los routers. Para la nube, fue necesario investigar para que funcionara como un Internet real.
+Aprobado por: Luis Felipe Bonilla Patiño
 
 Novedades
 
 Novedad 1: Al intentar configurar la Nube (Frame Relay), la interfaz gráfica de Packet Tracer no me dejaba cambiar la encapsulación de los puertos seriales en los routers.
 
-    Solución: Consulté con inteligencia artificial (Gemini) y tutoriales, donde entendí que tocaba entrar a la pestaña CLI del router y escribir el comando encapsulation frame-relay directamente en la interfaz.
+Solución: Consulté con inteligencia artificial (Gemini) y tutoriales, donde entendí que tocaba entrar a la pestaña CLI del router y escribir el comando encapsulation frame-relay directamente en la interfaz.
 
 Pendientes:
 
-    Pruebas de funcionalidad y simulación de envío de paquetes (Asignado a: Juan Esteban Bustos Marín).
-
-    Grabación del video explicativo y sustentación del laboratorio.
+Pruebas de funcionalidad y simulación de envío de paquetes (Asignado a: Juan Esteban Bustos Marín).
+Grabación del video explicativo y sustentación del laboratorio.
 
 Validación y revisión:
 

@@ -6,7 +6,7 @@ Nosotros ya sabíamos qué partes debían estar conectadas entre sí; sin embarg
 
 En este caso tomamos en cuenta un video [6], donde nos da más que nada una orientación de cómo debemos conectar cada dispositivo en nuestro laboratorio.
 
-<img width="2246" height="944" alt="topologia" src="https://github.com/user-attachments/assets/7face670-4832-4651-a302-25424984228c" />
+<img width="1098" height="461" alt="topologia" src="https://github.com/user-attachments/assets/781a2d3f-29cc-44a4-a14b-b4ccaea89c8b" />
 
 ### Proceso: 
 

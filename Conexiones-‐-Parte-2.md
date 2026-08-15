@@ -8,29 +8,26 @@ En este caso tomamos en cuenta un video [6], donde nos da más que nada una orie
 
 <img width="1098" height="461" alt="topologia" src="https://github.com/user-attachments/assets/781a2d3f-29cc-44a4-a14b-b4ccaea89c8b" />
 
-### Proceso: 
+### Proceso de cableado: 
 
-1. Conectamos con un cable serial los routers con nuestra CLOUD-PT
-2. Conectamos con un cable de cobre directo los siguientes elementos: 
+1. Conectamos con un cable serial DCE los routers con nuestra CLOUD-PT, para simular los enlaces de larga distancia que daría un proveedor de internet.
+2. Conectamos con un cable de cobre directo los siguientes elementos locales:
 
-                                   * Routers con switches 
-
-                                   * Switches con punto de acceso y dispositivos conectado por cable
-
+    * Routers con switches 
+    * Switches con los servidores, el punto de acceso y la computadora de la casa.
 
 ***
 
+Una vez conectado cada dispositivo de forma física, identificamos que ahora teníamos que configurar el direccionamiento lógico (esto para que cada dispositivo pueda realizar el proceso de la capa 3 del modelo OSI sin ningún problema). Definimos dos redes principales para los extremos:
 
-Una vez conectado cada dispositivo identificamos que teníamos ahora que configurar cada dirección ip (esto para que cada dispositivo pueda realizar el proceso de las capa 3 sin ningún problema). Definimos dos redes. 
+> Red de la casa (Familia Smith):
 
-> Red de la casa:
+192.168.1.0 (Puerta de enlace en el router: 192.168.1.1)
 
-192.168.1.1
+> Red de los servidores (Netflix):
 
-> Red de los servidores:
+200.100.50.0 (Puerta de enlace en el router: 200.100.50.1)
 
-200.100.50.1
+Por parte de Netflix, a los servidores se les asignó una dirección estática acorde a su red. Además, tomamos una decisión de diseño importante: separamos el servicio en dos servidores. Uno exclusivamente para alojar la página Web (HTTP) y otro que funciona como servidor DNS. El DNS es vital porque es el directorio que se encarga de traducir el nombre netflix.com a la dirección IP del servidor web para que la familia pueda acceder fácilmente.
 
-Por parte de los servidores se les asigno una dirección acorde teniendo en cuenta su res padre y por parte de la casa cada dispositivo se configuro con una DHCP [5]. El DHCP se basa en un protocolo de direcciones dinámicas del host, esto para no tener que andar asignando a cada rato una dirección a nuestros dispositivos, tanto cableados como inalámbricos, y solamente le asigna una dirección IP dinámica teniendo en cuenta la red padre.
-
-Adicionalmente hay que destacar que le asignamos a todos los dispositivos una mascara 
+<img width="1288" height="737" alt="DNS" src="https://github.com/user-attachments/assets/96174205-6768-46c2-9d6f-3785b9b50edb" />

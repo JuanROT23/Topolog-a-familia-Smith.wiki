@@ -60,6 +60,29 @@ Para verificar esto, en el PC abrimos el Web browser (navegador web) y en la URL
 
 ***
 
-***Experiencia de Juan Esteban Bustos:***
+# Acta 3: Probar el diseño
+**Fecha:** 
+**Lugar:** 
+**Personas implicadas: **
+
+
+### Objetivo del día:
+Identificar los métodos de verificación que se va a utilizar para demostrar técnicamente que el diseño realizado en Packet Tracer funciona.
+
+### Registro de actividades:
+**1. Adquiriendo conocimientos:** Se investigo y se consultó los métodos mas efectivos para validar que los datos sean transferidos correctamente de una red a otra. 
+**Hora:** 1:00pM - 4:00PM
+**Estado:** Finalizado
+**2. 
+**Hora:**
+**Estado:** Finalizado
+### Decisiones tomadas: 
+**Decisión 1:** 
+> **Justificación:** 
+> **Aprobado por:** 
+### Novedades
+**Novedad 1:** 
+> Solución:
+### Validación y revisión: 
 
 

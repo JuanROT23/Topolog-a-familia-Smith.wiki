@@ -42,3 +42,53 @@ Finalmente, como la información debía viajar de la red de la casa hasta la red
 
 <img width="863" height="493" alt="cloud" src="https://github.com/user-attachments/assets/e9e80f75-dfcf-436f-a63f-3e2570a88104" />
 
+Acta 2: Implementación y Configuración
+
+Fecha: 11 de agosto de 2026
+
+Lugar: Trabajo individual (Casa)
+
+Personas implicadas:
+
+    Luis Felipe Bonilla Patiño
+
+Objetivo del día:
+
+Realizar la conexión física de todos los dispositivos, configurar las direcciones IP (Capa 3) y levantar los servicios necesarios (Nube, DNS, DHCP) para que las dos redes se puedan comunicar.
+
+Registro de actividades:
+
+1. Cableado de los componentes: Basándome en la topología definida y los videos de apoyo, conecté los dispositivos usando cables seriales para la WAN (nube) y cables de cobre directos para la LAN.
+Hora: 6:00 PM - 6:40 PM
+Estado: Finalizado
+
+2. Asignación de IPs y configuración de servidores: Configuré las direcciones IP de los routers y monté el servidor web de Netflix. Adicionalmente, agregué un servidor DNS y un servidor DHCP en la red de la casa para automatizar la entrega de IPs.
+Hora: 7:00 PM - 8:10 PM
+Estado: Finalizado
+
+3. Configuración de Nube y Rutas: Configuramos el Frame Relay en la nube central y creamos las rutas estáticas en los routers para que los paquetes sepan cómo llegar a su destino.
+Hora: 8:50 PM - 9:30 PM
+Estado: Finalizado
+
+Decisiones tomadas:
+
+Decisión 1: Agregar servidores dedicados para DHCP y DNS, además de configurar Frame Relay en la nube.
+
+    Justificación: Como aún no hemos profundizado en estos temas en clase, separarlos en servidores gráficos facilitaba mucho el trabajo sin depender de tantos comandos de consola en los routers. Para la nube, fue necesario investigar para que funcionara como un Internet real.
+    Aprobado por: Luis Felipe Bonilla Patiño
+
+Novedades
+
+Novedad 1: Al intentar configurar la Nube (Frame Relay), la interfaz gráfica de Packet Tracer no me dejaba cambiar la encapsulación de los puertos seriales en los routers.
+
+    Solución: Consulté con inteligencia artificial (Gemini) y tutoriales, donde entendí que tocaba entrar a la pestaña CLI del router y escribir el comando encapsulation frame-relay directamente en la interfaz.
+
+Pendientes:
+
+    Pruebas de funcionalidad y simulación de envío de paquetes (Asignado a: Juan Esteban Bustos Marín).
+
+    Grabación del video explicativo y sustentación del laboratorio.
+
+Validación y revisión:
+
+Juan David Ortiz Rendón.

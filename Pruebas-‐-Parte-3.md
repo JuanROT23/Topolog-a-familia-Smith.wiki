@@ -62,14 +62,16 @@ Para verificar esto, en el PC abrimos el Web browser (navegador web) y en la URL
 
 # Acta 3: Probar el diseño
 
-**Primer Objetivo**: Identificar los métodos de verificación que se van a utilizar para demostrar técnicamente que el diseño realizado en Packet Tracer funciona.
+##Primer Objetivo: 
+
+Identificar los métodos de verificación que se van a utilizar para demostrar técnicamente que el diseño realizado en Packet Tracer funciona.
 
 **Fecha:** 10 de agosto
 **Lugar:** Campus de la Universidad de la Sabana
 **Personas implicadas: ** Juan Esteban Bustos
 
 
-## Registro de actividades:
+**Registro de actividades:
 **1. Adquir conocimientos:** Se investigo y se consultó los métodos mas efectivos para validar que los datos sean transferidos correctamente de una red a otra. 
 **Hora:** 1:00pM - 4:00PM
 **Estado:** Finalizado
@@ -78,12 +80,15 @@ Para verificar esto, en el PC abrimos el Web browser (navegador web) y en la URL
 **Hora:** 4:00PM - 5:00PM
 **Estado:** Finalizado
 
-**Segundo Objetivo**:Se realizaron las pruebas previamente definidas y posteriormente se documentó y se tomó evidencia de los resultados.
+##Segundo Objetivo: 
+Se realizaron las pruebas previamente definidas y posteriormente se documentó y se tomó evidencia de los resultados.
 **Fecha:** 13 de agosto
 **Lugar:** Campus de la Universidad de la Sabana
 **Personas implicadas: ** Juan David Ortiz, Juan Esteban Bustos
 
-**Tercer Objetivo**:Se acordó el día para grabar el video de 5 minutos que será enviado al profesor King para sustentar lo que se hizo en el laboratorio. 
+##Tercer Objetivo: 
+
+Se acordó el día para grabar el video de 5 minutos que será enviado al profesor King para sustentar lo que se hizo en el laboratorio. 
 **Fecha:** 14 de agosto
 **Lugar:** Campus de la Universidad de la Sabana
 **Personas implicadas: ** Juan David Ortiz, Juan Esteban Bustos y Luis Felipe Bonilla
@@ -99,8 +104,7 @@ Para verificar esto, en el PC abrimos el Web browser (navegador web) y en la URL
 > **Aprobado por:** Juan David Ortiz, Juan Esteban Bustos y Luis Felipe Bonilla
 
 ### Novedades
-**Novedad 1:** 
-> Solución:
-### Validación y revisión: 
+**Novedad 1:** Al iniciar el laboratorio, no sabíamos cuáles herramientas de Packet Tracer eran las más adecuadas para demostrar el cumplimiento del modelo OSI/TCP-IP
+> Solución: combinar el modo Real (ping, ipconfig, navegador web) con el modo Simulación (PDU Information), ya que evidencian tanto la conectividad como el análisis técnico por capas. Además, con las explicaciones en clase y dudas aclaradas con el Profesor King fue fácil solucionar esto.
 
 

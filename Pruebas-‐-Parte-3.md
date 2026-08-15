@@ -61,21 +61,35 @@ Para verificar esto, en el PC abrimos el Web browser (navegador web) y en la URL
 ***
 
 # Acta 3: Probar el diseño
-**Fecha:** 
-**Lugar:** 
-**Personas implicadas: **
 
+**Primer Objetivo**: Identificar los métodos de verificación que se van a utilizar para demostrar técnicamente que el diseño realizado en Packet Tracer funciona.
 
-### Objetivo del día:
-Identificar los métodos de verificación que se va a utilizar para demostrar técnicamente que el diseño realizado en Packet Tracer funciona.
+**Fecha:** 10 de agosto
+**Lugar:** Campus de la Universidad de la Sabana
+**Personas implicadas: ** Juan Esteban Bustos
+
 
 ### Registro de actividades:
-**1. Adquiriendo conocimientos:** Se investigo y se consultó los métodos mas efectivos para validar que los datos sean transferidos correctamente de una red a otra. 
+**1. Adquir conocimientos:** Se investigo y se consultó los métodos mas efectivos para validar que los datos sean transferidos correctamente de una red a otra. 
 **Hora:** 1:00pM - 4:00PM
 **Estado:** Finalizado
-**2. 
-**Hora:**
+
+**2. Selección de métodos de validación:*** Con lo investigado, se definió que utilizar el comando ping, el navegador web y usar PDU simples en el modo simulación de Packet Tracer son herramientas suficientes para validar el flujo de datos y observar el modelo OSI/TCP-IP.
+**Hora:** 4:00PM - 5:00PM
 **Estado:** Finalizado
+
+**Segundo Objetivo**:Se realizaron las pruebas previamente definidas y posteriormente se documentó y se tomó evidencia de los resultados.
+**Fecha:** 13 de agosto
+**Lugar:** Campus de la Universidad de la Sabana
+**Personas implicadas: ** Juan David Ortiz, Juan Esteban Bustos
+
+**Tercer Objetivo**:Se acordó el día para grabar el video de 5 minutos que será enviado al profesor King para sustentar lo que se hizo en el laboratorio. 
+**Fecha:** 14 de agosto
+**Lugar:** Campus de la Universidad de la Sabana
+**Personas implicadas: ** Juan David Ortiz, Juan Esteban Bustos y Luis Felipe Bonilla
+
+
+
 ### Decisiones tomadas: 
 **Decisión 1:** 
 > **Justificación:** 

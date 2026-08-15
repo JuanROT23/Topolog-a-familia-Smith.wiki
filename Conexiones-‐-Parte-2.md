@@ -32,3 +32,13 @@ Por parte de Netflix, a los servidores se les asignó una dirección estática a
 
 <img width="862" height="493" alt="DNS" src="https://github.com/user-attachments/assets/9c8e0aef-1255-4f85-8be9-f4f00ce3d22c" />
 
+Por parte de la casa, cada dispositivo de la familia se configuró mediante DHCP [5]. El DHCP se basa en un protocolo de asignación dinámica, esto para no tener que andar asignando a cada rato una dirección manual a nuestros dispositivos, tanto cableados como inalámbricos. Para facilitar esto en Packet Tracer sin usar tantos comandos de consola, agregamos un pequeño servidor local en la casa dedicado solo a repartir IPs de la red padre, entregando también la dirección del DNS de Netflix.
+
+<img width="861" height="495" alt="dhcp" src="https://github.com/user-attachments/assets/4610de1b-abd0-44b5-be34-d2cd2de2f231" />
+
+Adicionalmente, hay que destacar que le asignamos a todos los dispositivos una máscara de subred estándar de 255.255.255.0, la cual nos permite mantener nuestras redes locales bien definidas.
+
+Finalmente, como la información debía viajar de la red de la casa hasta la red de Netflix pasando por la nube de Internet, tuvimos que investigar cómo conectar ambos mundos. En la Nube configuramos una tecnología llamada Frame Relay para crear un puente interno entre ambos cables seriales. Luego, a los routers les configuramos el enrutamiento (una ruta estática en Netflix y una ruta por defecto en la casa) para que los paquetes de datos supieran qué camino tomar para llegar a su destino y poder regresar.
+
+<img width="863" height="493" alt="cloud" src="https://github.com/user-attachments/assets/e9e80f75-dfcf-436f-a63f-3e2570a88104" />
+

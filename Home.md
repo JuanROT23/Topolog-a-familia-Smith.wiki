@@ -34,11 +34,11 @@ En este primer acercamiento con el diseño identificamos varios factores de los 
 
 # Acta 1: Definición
 
-Fecha: 4 de agosto de 2026
+**Fecha:** 4 de agosto de 2026
 
-Lugar: Campus centra Universidad de la Sabana
+**Lugar:** Campus centra Universidad de la Sabana
 
-Personas implicadas: 
+**Personas implicadas: **
 
 1. Juan Esteban Bustos Marín 
 2. Juan David Ortiz
@@ -49,29 +49,29 @@ Identificar los componentes base de cada red, teniendo en cuenta su tipología, 
 
 ### Registro de actividades:
 
-1. Adquiriendo conocimientos: Se avanzo primordialmente con el curso de Cisco packet tracer dado por el profesor King. Esto para poder identificar e ir conociendo que factores y que funcionalidades nos brinda la aplicación de Cisco. 
+**1. Adquiriendo conocimientos:** Se avanzo primordialmente con el curso de Cisco packet tracer dado por el profesor King. Esto para poder identificar e ir conociendo que factores y que funcionalidades nos brinda la aplicación de Cisco. 
 
-Hora: 9:00AM - 11:00AM
+**Hora:** 9:00AM - 11:00AM
 
-Estado: Finalizado
+**Estado:** Finalizado
 
-2. Maquetación y familiarizado: En esta actividad queríamos ir implementando nuestros conocimientos en la aplicación. Además se investigo en profundidad sobre los tipos de redes SOHO y empresarial y como diferencian.
+**2. Maquetación y familiarizado:** En esta actividad queríamos ir implementando nuestros conocimientos en la aplicación. Además se investigo en profundidad sobre los tipos de redes SOHO y empresarial y como diferencian.
 
-Hora: 11:00AM - 12:00PM ; 2:00PM - 3:00PM
+**Hora:** 11:00AM - 12:00PM ; 2:00PM - 3:00PM
 
-Estado: Finalizado
+**Estado:** Finalizado
 
 ### Decisiones tomadas: 
 
-Decisión 1: Separación de estructura de redes
+**Decisión 1:** Separación de estructura de redes
 
-> Justificación: Esto se implemento no solo por temas de estética sino también para temas de compresión; si bien estamos teniendo un refuerzo por medio de las clases del profesor King, consideramos primordial ir entendiendo el funcionamiento y la distribución de cada red.
+> **Justificación:** Esto se implemento no solo por temas de estética sino también para temas de compresión; si bien estamos teniendo un refuerzo por medio de las clases del profesor King, consideramos primordial ir entendiendo el funcionamiento y la distribución de cada red.
 
-> Aprobado por: Juan Esteban Bustos Marín
+> **Aprobado por:** Juan Esteban Bustos Marín
 
 ### Novedades
 
-Novedad 1: Teníamos muchas dudas frente a la profundización de defición y caracterización que presente cada tipo de red y sus posibles protocolos a utilizar.
+**Novedad 1:** Teníamos muchas dudas frente a la profundización de defición y caracterización que presente cada tipo de red y sus posibles protocolos a utilizar.
 
 > Solución: Investigación profunda vía web y repaso general de lecturas de la clase.
 

@@ -5,8 +5,7 @@ Para el inicio de este apartado intentamos identificar cuál es la mejor forma d
 Nosotros ya sabíamos qué partes debían estar conectadas entre sí; sin embargo, teníamos dudas frente a qué tipo de cable se tenía que utilizar (evidentemente acá en Packet Tracer, si bien se puede diseñar con base en factores del entorno como la interferencia, no tomamos en cuenta este tipo de posibles factores físicos en este laboratorio).
 
 En este caso tomamos en cuenta un video [6], donde nos da más que nada una orientación de cómo debemos conectar cada dispositivo en nuestro laboratorio.
-
-<img width="1085" height="352" alt="Screenshot 2026-08-13 at 10 53 43 AM" src="https://github.com/user-attachments/assets/05015ca2-6cf1-4b19-98e9-36461d17ab72" />
+<img width="1945" height="767" alt="topologia" src="https://github.com/user-attachments/assets/5215abb0-04cc-4862-b27e-9f6e568a405e" />
 
 ### Proceso: 
 

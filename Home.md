@@ -35,6 +35,7 @@ En este primer acercamiento con el diseño identificamos varios factores de los 
 # Acta 1: Definición
 
 Fecha: 4 de agosto de 2026
+
 Lugar: Campus centra Universidad de la Sabana
 
 Personas implicadas: 

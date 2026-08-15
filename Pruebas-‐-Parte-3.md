@@ -62,7 +62,7 @@ Para verificar esto, en el PC abrimos el Web browser (navegador web) y en la URL
 
 # Acta 3: Probar el diseño
 
-##Primer Objetivo: 
+### Primer Objetivo: 
 
 Identificar los métodos de verificación que se van a utilizar para demostrar técnicamente que el diseño realizado en Packet Tracer funciona.
 
@@ -80,13 +80,13 @@ Identificar los métodos de verificación que se van a utilizar para demostrar t
 **Hora:** 4:00PM - 5:00PM
 **Estado:** Finalizado
 
-##Segundo Objetivo: 
+### Segundo Objetivo: 
 Se realizaron las pruebas previamente definidas y posteriormente se documentó y se tomó evidencia de los resultados.
 **Fecha:** 13 de agosto
 **Lugar:** Campus de la Universidad de la Sabana
 **Personas implicadas: ** Juan David Ortiz, Juan Esteban Bustos
 
-##Tercer Objetivo: 
+### Tercer Objetivo: 
 
 Se acordó el día para grabar el video de 5 minutos que será enviado al profesor King para sustentar lo que se hizo en el laboratorio. 
 **Fecha:** 14 de agosto

@@ -32,13 +32,57 @@ En este primer acercamiento con el diseño identificamos varios factores de los 
 
 ***
 
-**Experiencia Juan David Ortiz**
+# Acta 1: Definición
 
-En esta primera fase no solo identificamos componentes porque si, sino identificamos flujo de información. Como bien lo habíamos hablado en clase empeñamos conceptos de topologías de redes LAN (local) y sobre todo identificamos las fases y los niveles - capas de todo el flujo de información. Si bien no llevamos avances significativos, definimos la base nuestro mapa, por lo que lo que queda más adelante sería identificar conexiones y algunas configuraciones. 
+Fecha: 4 de agosto de 2026
+Lugar: Campus centra Universidad de la Sabana
 
-He de aclarar que en este proceso de identificación no se realizo ningún tipo de búsqueda con alguna inteligencia artificial, ya que consideramos que todo empleado fue explicado por el profesor y comprendido por nosotros. 
+Personas implicadas: 
 
-Si bien esta esta es una de las fases más simples, este trabajo me llevo a pensar más allá de una simple conexión, y pensar en algo más cercano al mundo real pero en una menor escala. No fue trabajo fácil ya que tocaba además de identificar bien cada componente, identificar (lo verdaderamente importante) el funcionamiento y el flujo completo.
+1. Juan Esteban Bustos Marín 
+2. Juan David Ortiz
+
+### Objetivo del día:
+
+Identificar los componentes base de cada red, teniendo en cuenta su tipología, arquitectura y petición especifica para el diseño de la red en este escenario.
+
+### Registro de actividades:
+
+1. Adquiriendo conocimientos: Se avanzo primordialmente con el curso de Cisco packet tracer dado por el profesor King. Esto para poder identificar e ir conociendo que factores y que funcionalidades nos brinda la aplicación de Cisco. 
+
+Hora: 9:00AM - 11:00AM
+
+Estado: Finalizado
+
+2. Maquetación y familiarizado: En esta actividad queríamos ir implementando nuestros conocimientos en la aplicación. Además se investigo en profundidad sobre los tipos de redes SOHO y empresarial y como diferencian.
+
+Hora: 11:00AM - 12:00PM ; 2:00PM - 3:00PM
+
+Estado: Finalizado
+
+### Decisiones tomadas: 
+
+Decisión 1: Separación de estructura de redes
+
+> Justificación: Esto se implemento no solo por temas de estética sino también para temas de compresión; si bien estamos teniendo un refuerzo por medio de las clases del profesor King, consideramos primordial ir entendiendo el funcionamiento y la distribución de cada red.
+
+> Aprobado por: Juan Esteban Bustos Marín
+
+### Novedades
+
+Novedad 1: Teníamos muchas dudas frente a la profundización de defición y caracterización que presente cada tipo de red y sus posibles protocolos a utilizar.
+
+> Solución: Investigación profunda vía web y repaso general de lecturas de la clase.
+
+### Pendiendes: 
+
+1. Cablead de los componentes
+2. Configuración de redes (IP's)
+3. Pruebas de funcionalidad
+
+### Validación y revisión: 
+
+Luis Felipe Bonilla Patino.
 
 
 
